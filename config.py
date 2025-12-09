@@ -3,6 +3,6 @@ customuser = "admin"
 custompass = "chunchunqwer1234"
 customdb = "employee"
 custombucket = "chuakimchun-employee"
-customregion = "us-east-1b
+customregion = "us-east-1b"
 "
 
